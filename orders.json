@@ -1,0 +1,18 @@
+[
+    {
+        "order_id": 1,
+        "customer": "matt",
+        "item": "Espresso",
+        "quantity": 1,
+        "total": 2.5,
+        "status": "Cancelled"
+    },
+    {
+        "order_id": 2,
+        "customer": "Matt",
+        "item": "Latte",
+        "quantity": 5,
+        "total": 21.25,
+        "status": "Placed"
+    }
+]
